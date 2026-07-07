@@ -141,7 +141,7 @@ RevShopDB is a Windows Forms-based Automotive Parts Inventory and Point of Sale 
 1. Clone the repository.
 
 ```bash
-m-code1/RevShopDB: CPE262 Final Project 
+git clone https://github.com/m-code1/RevShopDB.git
 ```
 
 2. Open the solution in Visual Studio.
