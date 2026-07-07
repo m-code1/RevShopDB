@@ -154,10 +154,13 @@ git clone https://github.com/m-code1/RevShopDB.git
 
 ---
 
+
 ## Author
 
-Gerarman, Mhar John Y.
+**Mhar John Y. Gerrarman**
 
 CPE262 Final Project
+
+Bachelor of Science in Computer Engineering
 
 May 6, 2026
